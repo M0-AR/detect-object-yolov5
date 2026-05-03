@@ -15,7 +15,7 @@ import cv2
 from matplotlib import pyplot as plt
 
 # Load the model
-model = torch.hub.load('ultralytics/yolov5', 'yolov5s', pretrained=True)
+model = torch.hub.load('ultralytics/yolov5', 'yolov5s', pretrained=True, trust_repo=True)
 
 # Enable Autoshape.
 # model = model.summary()
